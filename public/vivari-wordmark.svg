@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" fill="none">
+  <!-- Vivari Horizontal Wordmark -->
+  <defs>
+    <linearGradient id="vg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <!-- Logo mark -->
+  <path d="M6 34 L18 6 L30 34" stroke="url(#vg2)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 6 L18 17" stroke="url(#vg2)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M11 12 L16 17" stroke="url(#vg2)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 12 L20 17" stroke="url(#vg2)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Wordmark -->
+  <text x="44" y="28" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#1E293B" letter-spacing="-0.5">Vivari</text>
+</svg>
